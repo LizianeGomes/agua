@@ -175,6 +175,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Palm_0_Rachis
       objectReference: {fileID: 0}
+    - target: {fileID: -927199367670048503, guid: 271ce4b7b0e46ca4088f80ee02595f7e, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -191,6 +195,10 @@ PrefabInstance:
     - target: {fileID: 1138176751588900229, guid: 5a60b477e0eab1745a9781e4ecdc17ff, type: 3}
       propertyPath: m_Name
       value: Tropical_Rosette
+      objectReference: {fileID: 0}
+    - target: {fileID: 1138176751588900229, guid: 5a60b477e0eab1745a9781e4ecdc17ff, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3304474043668769298, guid: 5a60b477e0eab1745a9781e4ecdc17ff, type: 3}
       propertyPath: m_LocalPosition.x
@@ -289,6 +297,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Frangipani_Cream (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 4436020316445146580, guid: eb1a87d4ecb16584ab7919f5d3608d92, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -380,13 +392,13 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 330585543}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.23457117, y: -0, z: -0, w: 0.972099}
-  m_LocalPosition: {x: 0, y: 8.8, z: -8.2}
+  m_LocalRotation: {x: 0.2776645, y: -0, z: -0, w: 0.96067816}
+  m_LocalPosition: {x: 0, y: 15.4, z: -34.3}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 27.133, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 32.242, y: 0, z: 0}
 --- !u!114 &330585547
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -483,6 +495,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Underwater_Stone
       objectReference: {fileID: 0}
+    - target: {fileID: 5778791711976863919, guid: e33dfba903e38cb49b759644360709b9, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -543,6 +559,10 @@ PrefabInstance:
     - target: {fileID: -927199367670048503, guid: 61f9447a7b97eae4d9e37886eba4dfb3, type: 3}
       propertyPath: m_Name
       value: Palm_0_Trunk
+      objectReference: {fileID: 0}
+    - target: {fileID: -927199367670048503, guid: 61f9447a7b97eae4d9e37886eba4dfb3, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -732,6 +752,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Palm_0_Fronds
       objectReference: {fileID: 0}
+    - target: {fileID: -927199367670048503, guid: 57ec994df9b58f640b8a7ddc923b227d, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -748,6 +772,10 @@ PrefabInstance:
     - target: {fileID: 5290000326787662625, guid: c1b7bead1e974e74a850dfa070bbefd9, type: 3}
       propertyPath: m_Name
       value: Hibiscus_Coral
+      objectReference: {fileID: 0}
+    - target: {fileID: 5290000326787662625, guid: c1b7bead1e974e74a850dfa070bbefd9, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6463662780723624549, guid: c1b7bead1e974e74a850dfa070bbefd9, type: 3}
       propertyPath: m_LocalPosition.x
@@ -845,6 +873,10 @@ PrefabInstance:
     - target: {fileID: 5778791711976863919, guid: e33dfba903e38cb49b759644360709b9, type: 3}
       propertyPath: m_Name
       value: Underwater_Stone (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5778791711976863919, guid: e33dfba903e38cb49b759644360709b9, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -966,7 +998,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: b08c80aea21f4854aaf06d563cde1319, type: 2}
+  - {fileID: 2100000, guid: a1c50a08cdd150243a8c6125ec6ee08d, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -1007,8 +1039,8 @@ Transform:
   m_GameObject: {fileID: 887970617}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -292.5591, y: -0.01, z: 91.6002}
-  m_LocalScale: {x: 119.43615, y: 1, z: 48.048763}
+  m_LocalPosition: {x: -15.4235, y: -0, z: 40.6718}
+  m_LocalScale: {x: 19.183405, y: 1, z: 14.777319}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -1065,6 +1097,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Frangipani_Cream
       objectReference: {fileID: 0}
+    - target: {fileID: 4436020316445146580, guid: eb1a87d4ecb16584ab7919f5d3608d92, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1081,6 +1117,10 @@ PrefabInstance:
     - target: {fileID: 1138176751588900229, guid: 5a60b477e0eab1745a9781e4ecdc17ff, type: 3}
       propertyPath: m_Name
       value: Tropical_Rosette (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1138176751588900229, guid: 5a60b477e0eab1745a9781e4ecdc17ff, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3304474043668769298, guid: 5a60b477e0eab1745a9781e4ecdc17ff, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1183,6 +1223,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Palm_1_Fronds
       objectReference: {fileID: 0}
+    - target: {fileID: -927199367670048503, guid: 21267863c5377d24b907f47bed941a83, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1199,6 +1243,10 @@ PrefabInstance:
     - target: {fileID: 1138176751588900229, guid: 5a60b477e0eab1745a9781e4ecdc17ff, type: 3}
       propertyPath: m_Name
       value: Tropical_Rosette (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 1138176751588900229, guid: 5a60b477e0eab1745a9781e4ecdc17ff, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3304474043668769298, guid: 5a60b477e0eab1745a9781e4ecdc17ff, type: 3}
       propertyPath: m_LocalPosition.x
@@ -1305,6 +1353,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Sloping_Seabed
       objectReference: {fileID: 0}
+    - target: {fileID: 6681186463055186627, guid: eedbe49a51f0eb0489587ad165e02c25, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1362,6 +1414,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Beach_Boulder_C
       objectReference: {fileID: 0}
+    - target: {fileID: 6669319157666738697, guid: ac49d9623bef26e41953c2d0efa0bb3f, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1418,6 +1474,10 @@ PrefabInstance:
     - target: {fileID: 5778791711976863919, guid: e33dfba903e38cb49b759644360709b9, type: 3}
       propertyPath: m_Name
       value: Underwater_Stone (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5778791711976863919, guid: e33dfba903e38cb49b759644360709b9, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
